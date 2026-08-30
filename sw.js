@@ -1,5 +1,5 @@
 // Touch Board service worker — cache-first so the app works fully offline.
-const CACHE = 'touch-board-v1';
+const CACHE = 'touch-board-v2';
 const ASSETS = [
   './',
   './index.html',
